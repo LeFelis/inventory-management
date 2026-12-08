@@ -482,3 +482,11 @@ src/
 **Filters:** Composable → refs → watch for changes
 **Keys:** Always use unique IDs, never array index
 **API calls:** Centralize in api.js, wrap in try/catch
+
+## App Shell and Design Tokens
+
+- **Shell** (`src/App.vue`): dark fixed sidebar (collapsible to an icon rail, state in `localStorage` key `sidebar-collapsed`, collapsed by default below 1024px), off-canvas drawer below 768px (closes on backdrop click, Esc and route change), slim top bar with page title, `LanguageSwitcher` and `ProfileMenu`, and `FilterBar` under the top bar.
+- **Nav**: driven by the `navItems` array in `App.vue`; add new routes there and add a `nav.*` key to both `locales/en.js` and `locales/ja.js`. `/` uses exact matching for the active state.
+- **Tokens**: CSS custom properties on `:root` in `App.vue` (`--space-*`, `--color-*`, `--chart-*`, `--radius-*`, `--shadow-*`, layout sizes). Use them instead of hard-coded px/hex values.
+- **Shared styles** (global, in `App.vue`): `.card`, `.card-header`, `.stat-card`, `table`, `.badge`, `.table-container`. Table cells never wrap; wide tables scroll inside `.table-container`.
+- **Stacking**: sidebar 50, top bar 40, filter bar 30, modals 2000 (teleported to `body`).
