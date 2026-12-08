@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: sidebar-replaces-top-tabs
+expected_outcome: |
+  The top nav tabs are replaced by a left sidebar listing every route (Overview, Inventory, Orders, Finance, Demand Forecast, Reports) with a clear active state. Profile menu, language switcher and filter bar still render and work from their new locations. A spacing/color token system is introduced and applied across views. The client builds successfully and the report lists changed files and what was verified.

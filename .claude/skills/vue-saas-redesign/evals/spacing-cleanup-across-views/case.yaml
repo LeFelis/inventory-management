@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: spacing-cleanup-across-views
+expected_outcome: |
+  Spacing tokens on a fixed scale are defined globally and hardcoded margin/padding/gap values in the view files are replaced with them; cards, tables and page headers share one style. Navigation is moved to a left sidebar. Script logic in the views is unchanged and the build passes.
